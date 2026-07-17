@@ -1,6 +1,6 @@
 // load in the shader
 function preload() {
-  exampleShader = loadShader('./shaders/default.vert', './shaders/shaping_functions.frag');
+  exampleShader = loadShader('./shaders/default.vert', './shaders/colors.frag');
   textureImg = loadImage("dog.jpg")
 }
 
