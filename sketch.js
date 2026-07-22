@@ -1,6 +1,6 @@
 // load in the shader
 function preload() {
-  exampleShader = loadShader('./shaders/default.vert', './shaders/colors.frag');
+  exampleShader = loadShader('./shaders/default.vert', './shaders/rectangle.frag');
   textureImg = loadImage("dog.jpg")
 }
 
@@ -28,7 +28,7 @@ function draw() {
   exampleShader.setUniform("u_mouse", [mouseX, mouseY]);
 
   // run shader
-  rect(0, 0, width, height);
+  rect(-width, -height, width*2, height*2);
   // ellipse(0, 0, width, height, 150);
 }
 
